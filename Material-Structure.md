@@ -1,5 +1,3 @@
-# Structure
-
 Given the path to a validly structured assignment, Curricula's compiler produces a set of artifacts based on the assignment's contents.
 While the root directory of an assignment can provide additional information, Curricula's material structure is largely problem-centric, so it is best understood by reviewing problem structure.
 
